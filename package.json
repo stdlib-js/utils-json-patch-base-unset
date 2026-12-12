@@ -1,0 +1,91 @@
+{
+  "name": "@stdlib/utils-json-patch-base-unset",
+  "version": "0.0.0",
+  "description": "Immutably unset a value according to a specified document path using structural sharing.",
+  "license": "Apache-2.0",
+  "author": {
+    "name": "The Stdlib Authors",
+    "url": "https://github.com/stdlib-js/stdlib/graphs/contributors"
+  },
+  "contributors": [
+    {
+      "name": "The Stdlib Authors",
+      "url": "https://github.com/stdlib-js/stdlib/graphs/contributors"
+    }
+  ],
+  "main": "./lib",
+  "directories": {
+    "benchmark": "./benchmark",
+    "doc": "./docs",
+    "example": "./examples",
+    "lib": "./lib",
+    "test": "./test"
+  },
+  "types": "./docs/types",
+  "scripts": {
+    "test": "make test",
+    "test-cov": "make test-cov",
+    "examples": "make examples",
+    "benchmark": "make benchmark"
+  },
+  "homepage": "https://stdlib.io",
+  "repository": {
+    "type": "git",
+    "url": "git://github.com/stdlib-js/utils-json-patch-base-unset.git"
+  },
+  "bugs": {
+    "url": "https://github.com/stdlib-js/stdlib/issues"
+  },
+  "dependencies": {
+    "@stdlib/assert-is-array": "^0.2.3",
+    "@stdlib/assert-is-plain-object": "^0.2.3",
+    "@stdlib/string-format": "^0.2.3",
+    "@stdlib/utils-copy": "^0.2.3",
+    "@stdlib/utils-json-pointer-base-resolve-token": "github:stdlib-js/utils-json-pointer-base-resolve-token#main",
+    "@stdlib/error-tools-fmtprodmsg": "^0.2.3"
+  },
+  "devDependencies": {
+    "@stdlib/assert-has-own-property": "^0.2.3",
+    "tape": "git+https://github.com/kgryte/tape.git#fix/globby",
+    "istanbul": "^0.4.1",
+    "tap-min": "git+https://github.com/Planeshifter/tap-min.git",
+    "@stdlib/bench-harness": "^0.2.3"
+  },
+  "engines": {
+    "node": ">=0.10.0",
+    "npm": ">2.7.0"
+  },
+  "os": [
+    "aix",
+    "darwin",
+    "freebsd",
+    "linux",
+    "macos",
+    "openbsd",
+    "sunos",
+    "win32",
+    "windows"
+  ],
+  "keywords": [
+    "stdlib",
+    "stdutils",
+    "utilities",
+    "utility",
+    "utils",
+    "util",
+    "base",
+    "json",
+    "patch",
+    "json-patch",
+    "rfc6902",
+    "unset",
+    "remove",
+    "delete",
+    "immutable",
+    "structural-sharing"
+  ],
+  "funding": {
+    "type": "opencollective",
+    "url": "https://opencollective.com/stdlib"
+  }
+}
